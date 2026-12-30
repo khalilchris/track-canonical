@@ -1,0 +1,9 @@
+# Python >= 3.10 (required by the current DINOv2 code)
+torch>=2.5.1
+torchvision>=0.20.1
+numpy
+scipy
+pillow
+lpips
+pytest
+alpha_clip @ git+https://github.com/SunzeY/AlphaCLIP.git
